@@ -1,0 +1,575 @@
+@media (min-width: 990px) {
+  #header .thems {
+    right: 1rem;
+  }
+}
+@media (max-width: 1200px) {
+  .container {
+    padding: 0 4rem;
+  }
+  #home .container .row .home-content h2 {
+    font-size: 40px;
+  }
+  #home .container .row .home-img img {
+    width: 300px;
+    height: 300px;
+  }
+
+  #projects .container .row {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 991px) {
+  .container {
+    padding: 0 2rem;
+  }
+  #header .thems i {
+    font-size: 30px;
+  }
+
+  #header .container .links {
+    position: absolute;
+    top: 70px;
+    right: 0;
+    width: 100%;
+    background-color: var(--bg-color);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.6);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-20px);
+    transition:
+      opacity 0.4s ease,
+      transform 0.4s ease,
+      visibility 0.4s;
+    z-index: 999;
+  }
+  #header .container .links.active {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+  #header .container .links ul {
+    flex-direction: column;
+    padding: 10px 0;
+  }
+  #header .container .links ul li {
+    margin: 8px 0;
+  }
+  #header .container .links ul li a {
+    font-size: 17px;
+  }
+  #header .container .menu {
+    display: block;
+    cursor: pointer;
+  }
+
+  #home {
+    padding-top: 120px;
+    height: auto;
+  }
+  #home .container .row {
+    flex-direction: column-reverse;
+    gap: 2rem;
+    text-align: center;
+  }
+  #home .container .row .home-content h4 {
+    font-size: 22px;
+  }
+  #home .container .row .home-content h2 {
+    font-size: 35px;
+    margin-top: -15px;
+  }
+  #home .container .row .home-content h3 {
+    font-size: 22px;
+    margin-top: -15px;
+  }
+  #home .container .row .home-content p {
+    font-size: 16px;
+  }
+  #home .container .row .home-content .icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  #home .container .row .home-img img {
+    width: 280px;
+    height: 280px;
+  }
+
+  #about .container .about-content h2 {
+    font-size: 35px;
+  }
+
+  #skills .skills-content h2 {
+    font-size: 35px;
+  }
+
+  #projects .container .projects-content h2 {
+    font-size: 30px;
+  }
+  #projects .container .projects-content p {
+    font-size: 14px;
+  }
+  #projects .container .row {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  #projects .container .row .col h3 {
+    font-size: 25px;
+  }
+  #projects .container .row .col p {
+    font-size: 17px;
+  }
+
+  #faq {
+    padding: 80px 0;
+  }
+  #faq .container .row .col h3 {
+    font-size: 20px;
+    font-weight: 500;
+  }
+  #faq .container .row .col p {
+    font-size: 15px;
+  }
+
+  #contact {
+    padding: 80px 0;
+  }
+  #contact .contact-content h2 {
+    font-size: 35px;
+  }
+  #contact .container .row {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .footer-top .row {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    text-align: center;
+  }
+  .footer-top .row .col .social-icons {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 767px) {
+  .container {
+    padding: 0 1.5rem;
+  }
+
+  #header .thems {
+    right: 5rem;
+  }
+  #header .thems i {
+    font-size: 26px;
+  }
+
+  /* ---- Home ---- */
+  #home .container .row .home-content h4 {
+    font-size: 20px;
+  }
+  #home .container .row .home-content h2 {
+    font-size: 30px;
+  }
+  #home .container .row .home-content h3 {
+    font-size: 20px;
+  }
+  #home .container .row .home-content p {
+    font-size: 15px;
+  }
+  #home .container .row .home-content p br {
+    display: none;
+  }
+  #home .container .row .home-content .icon a i {
+    width: 40px;
+    height: 40px;
+    font-size: 20px;
+    margin-right: 10px;
+  }
+  #home .container .row .home-img img {
+    width: 250px;
+    height: 250px;
+  }
+  #home .container .row .home-content .work {
+    display: flex;
+    justify-content: center;
+  }
+
+  #about .container .about-content h2 {
+    font-size: 30px;
+  }
+  #about .container .about-content p {
+    font-size: 15px;
+  }
+
+  #skills .skills-content h2 {
+    font-size: 30px;
+  }
+
+  #projects .container .row {
+    grid-template-columns: 1fr;
+  }
+  #projects .container .projects-content h2 {
+    font-size: 26px;
+  }
+  #projects .container .projects-content p {
+    font-size: 14px;
+  }
+  #projects .container .row .col h3 {
+    font-size: 22px;
+  }
+  #projects .container .row .col p {
+    font-size: 15px;
+  }
+
+  #faq .container .row {
+    grid-template-columns: 1fr;
+  }
+
+  #contact .contact-content h2 {
+    font-size: 30px;
+  }
+  #contact .contact-content p {
+    font-size: 15px;
+    margin-bottom: 2rem;
+  }
+  #contact .container .row .info .contact-info .info-box i {
+    font-size: 20px;
+  }
+  #contact .container .row .info .contact-info .info-box h3 {
+    font-size: 18px;
+  }
+  #contact .container .row .info .contact-info .info-box p {
+    font-size: 14px;
+  }
+
+  .footer-top {
+    padding: 40px 0;
+  }
+  .footer-top .container .row .col.logo h3 {
+    font-size: 40px;
+  }
+  .footer-top h3 {
+    font-size: 25px;
+  }
+  .footer-top .row .col .social-icons a i {
+    width: 40px;
+    height: 40px;
+    font-size: 20px;
+    margin: 10px 8px 0;
+  }
+}
+
+@media (max-width: 575px) {
+  .container {
+    padding: 0 1rem;
+  }
+
+  #header .thems {
+    right: 5rem;
+  }
+
+  #home {
+    padding-top: 100px;
+  }
+  #home .container .row .home-content h4 {
+    font-size: 18px;
+  }
+  #home .container .row .home-content h2 {
+    font-size: 26px;
+  }
+  #home .container .row .home-content h3 {
+    font-size: 18px;
+  }
+  #home .container .row .home-content p {
+    font-size: 14px;
+  }
+  #home .container .row .home-content .icon {
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  #home .container .row .home-content .icon a i {
+    width: 35px;
+    height: 35px;
+    font-size: 18px;
+    margin-right: 8px;
+  }
+  #home .container .row .home-content .work a {
+    font-size: 16px;
+    padding: 5px 25px;
+  }
+  #home .container .row .home-img img {
+    width: 220px;
+    height: 220px;
+  }
+
+  #about {
+    padding: 60px 0;
+  }
+  #about .container .about-content {
+    padding: 10px 20px;
+  }
+  #about .container .about-content h2 {
+    font-size: 26px;
+  }
+  #about .container .about-content p {
+    font-size: 14px;
+  }
+
+  #skills {
+    padding: 60px 0;
+  }
+  #skills .skills-content h2 {
+    font-size: 28px;
+  }
+
+  #projects {
+    padding: 60px 0;
+  }
+  #projects .container .projects-content h2 {
+    font-size: 26px;
+  }
+  #projects .container .projects-content p {
+    font-size: 14px;
+  }
+  #projects .container .row .col h3 {
+    font-size: 22px;
+  }
+  #projects .container .row .col p {
+    font-size: 15px;
+  }
+  #projects .container .row .col .links {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+  #projects .container .row .col .links a {
+    flex: 1;
+    justify-content: center;
+    font-size: 15px;
+  }
+
+  #faq {
+    padding: 60px 0;
+  }
+  #faq .container .faq-content h2 {
+    font-size: 26px;
+  }
+  #faq .container .faq-content p {
+    font-size: 14px;
+  }
+  #faq .container .row .col h3 {
+    font-size: 18px;
+  }
+  #faq .container .row .col p {
+    font-size: 14px;
+  }
+
+  #contact {
+    padding: 60px 0;
+  }
+  #contact .contact-content h2 {
+    font-size: 26px;
+  }
+  #contact .contact-content p {
+    font-size: 14px;
+  }
+  #contact .container .row .info .contact-info .info-box {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  #contact .container .row .info .contact-info .info-box i {
+    margin-bottom: 5px;
+  }
+  #contact .container .row .info .contact-info .info-box h3 {
+    font-size: 16px;
+    margin-right: 0;
+  }
+  #contact .container .row .info .contact-info .info-box p {
+    font-size: 13px;
+  }
+  #contact .container .row .form form input,
+  #contact .container .row .form form textarea {
+    font-size: 14px;
+  }
+  #contact .container .row .form form button {
+    font-size: 16px;
+  }
+
+  .footer-top {
+    padding: 30px 0;
+  }
+  .footer-top .container .row .col.logo h3 {
+    font-size: 32px;
+  }
+  .footer-top h3 {
+    font-size: 22px;
+  }
+  .footer-top .row .col .social-icons a i {
+    width: 35px;
+    height: 35px;
+    font-size: 18px;
+    margin: 10px 6px 0;
+  }
+  footer p {
+    font-size: 14px;
+    margin-bottom: 15px;
+  }
+}
+
+@media (max-width: 400px) {
+  #home .container .row .home-img img {
+    width: 200px;
+    height: 200px;
+  }
+
+  #skills .skills-content h2 {
+    font-size: 26px;
+  }
+
+  #projects .container .row .col .links a {
+    font-size: 14px;
+    padding: 5px 10px;
+  }
+
+  #faq .container .faq-content h2 {
+    font-size: 24px;
+  }
+  #faq .container .faq-content p {
+    font-size: 13px;
+  }
+  #faq .container .row .col h3 {
+    font-size: 16px;
+    font-weight: 500;
+  }
+  #faq .container .row .col h3 i {
+    font-size: 17px;
+  }
+  #faq .container .row .col p {
+    font-size: 13px;
+  }
+
+  #contact .container .row .form form input,
+  #contact .container .row .form form textarea {
+    font-size: 13px;
+  }
+
+  .footer-top .container .row .col.logo h3 {
+    font-size: 28px;
+  }
+}
+
+@media (max-width: 320px) {
+  .container {
+    padding: 0 0.75rem;
+  }
+
+  #header .thems {
+    right: 3rem;
+  }
+  #header .thems i {
+    font-size: 16px;
+  }
+
+  #home {
+    padding-top: 90px;
+  }
+  #home .container .row .home-content h4 {
+    font-size: 15px;
+  }
+  #home .container .row .home-content h2 {
+    font-size: 20px;
+  }
+  #home .container .row .home-content h3 {
+    font-size: 15px;
+  }
+  #home .container .row .home-content p {
+    font-size: 12px;
+  }
+  #home .container .row .home-content .icon a i {
+    width: 30px;
+    height: 30px;
+    font-size: 15px;
+    margin-right: 5px;
+  }
+  #home .container .row .home-content .work a {
+    font-size: 13px;
+    padding: 4px 18px;
+  }
+  #home .container .row .home-img img {
+    width: 170px;
+    height: 170px;
+  }
+
+  #about .container .about-content h2 {
+    font-size: 22px;
+  }
+  #about .container .about-content p {
+    font-size: 12px;
+  }
+
+  #skills .skills-content h2 {
+    font-size: 22px;
+  }
+
+  #projects .container .projects-content h2 {
+    font-size: 20px;
+  }
+  #projects .container .row .col h3 {
+    font-size: 18px;
+  }
+  #projects .container .row .col p {
+    font-size: 12px;
+  }
+  #projects .container .row .col .links a {
+    font-size: 12px;
+  }
+
+  #faq .container .faq-content h2 {
+    font-size: 20px;
+  }
+  #faq .container .row .col h3 {
+    font-size: 14px;
+  }
+  #faq .container .row .col p {
+    font-size: 12px;
+  }
+
+  #contact .contact-content h2 {
+    font-size: 22px;
+  }
+  #contact .contact-content p {
+    font-size: 12px;
+  }
+  #contact .container .row .info .contact-info .info-box h3 {
+    font-size: 14px;
+  }
+  #contact .container .row .info .contact-info .info-box p {
+    font-size: 11px;
+  }
+  #contact .container .row .form form input,
+  #contact .container .row .form form textarea {
+    font-size: 12px;
+  }
+  #contact .container .row .form form button {
+    font-size: 13px;
+  }
+
+  .footer-top .container .row .col.logo h3 {
+    font-size: 24px;
+  }
+  .footer-top h3 {
+    font-size: 18px;
+  }
+  .footer-top .row .col .social-icons a i {
+    width: 30px;
+    height: 30px;
+    font-size: 14px;
+    margin: 8px 5px 0;
+  }
+  footer p {
+    font-size: 12px;
+  }
+}

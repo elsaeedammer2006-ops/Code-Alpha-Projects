@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Style CSS -->
+    <link rel="stylesheet" href="style.css" />
+    <!-- google icons -->
+    <link
+      href="https://fonts.googleapis.com/icon?family=Material+Icons"
+      rel="stylesheet"
+    />
+    <title>Music Player</title>
+  </head>
+  <body>
+    <div class="container">
+      <div class="bar">
+        <div class="top-bar">
+          <span class="material-icons">expand_more</span>
+          <span class="top-content">Now Playing</span>
+          <span class="material-icons">more_horiz</span>
+        </div>
+
+        <div class="img-area">
+          <img src="" alt="image" />
+        </div>
+
+        <div class="song-details">
+          <p class="name"></p>
+          <p class="artist"></p>
+        </div>
+
+        <div class="progress-area">
+          <div class="progress-bar">
+            <audio id="main-audio" src=""></audio>
+          </div>
+          <div class="song-timer">
+            <span class="current-time">00:00</span>
+            <span class="total-duration">00:00</span>
+          </div>
+        </div>
+
+        <div class="controls">
+          <span
+            id="repeat-music"
+            class="material-icons repeat"
+            title="Playlist Looped"
+            >repeat</span
+          >
+          <span id="prev" class="material-icons previous">skip_previous</span>
+          <span id="play" class="material-icons play">play_arrow</span>
+          <span id="next" class="material-icons next">skip_next</span>
+
+          <span id="shuffle-music" class="material-icons list">list</span>
+        </div>
+
+        <!-- playlist -->
+        <div id="playlist" class="playlist">
+          <div class="bg-close">
+            <span id="close-btn" class="close">close</span>
+          </div>
+
+          <div class="content">
+            <h3 id="qurane"></h3>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="./js/main.js"></script>
+    <script src="./js/music-list.js"></script>
+  </body>
+</html>
